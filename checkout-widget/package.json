@@ -1,0 +1,14 @@
+{
+  "name": "checkout-widget",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "webpack --config webpack.config.js"
+  },
+  "dependencies": {
+    "style-loader": "^3.3.3",
+    "css-loader": "^6.8.1",
+    "webpack": "^5.91.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

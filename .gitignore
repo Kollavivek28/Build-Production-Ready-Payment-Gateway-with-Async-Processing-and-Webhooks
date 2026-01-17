@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Node projects
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+checkout-page/node_modules/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+checkout-page/dist/
+coverage/
+
+# Misc
+*.pid
+*.seed
+*.tgz
+*.swp
